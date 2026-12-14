@@ -34,10 +34,12 @@
 
 | Proyecto | Qué es | Tecnologías |
 |---|---|---|
-| [**Kotoduo Producción**](https://github.com/THEAce-17/kotoduo-produccion) | Sistema web de seguimiento de producción para una pyme de confección y señalética de Temuco. Perfiles, bitácora inmutable, cumplimiento de la Ley 21.719, API JSON, Docker y 174 pruebas automatizadas. | Python · Django · PostgreSQL · Docker |
-| [**FitControl**](https://github.com/THEAce-17/fitcontrol-gym) | Software para gimnasio: socios, pagos, check-in por RUT, clases con cupos y rutinas. API REST + frontend separado. | Django REST · JavaScript · SQLite/Neon |
-| [**Sistema de Ferretería**](https://github.com/THEAce-17/ferreteria) | Gestión de ferretería: inventario, ventas, boletas en PDF, anulaciones y cierre de caja. | PHP · MySQL · FPDF |
+| **Kotoduo Producción** 🔒 | Sistema web de seguimiento de producción para una pyme de confección y señalética de Temuco. Perfiles, bitácora inmutable, cumplimiento de la Ley 21.719, API JSON, Docker y 174 pruebas automatizadas. | Python · Django · PostgreSQL · Docker |
+| **FitControl** 🔒 | Software para gimnasio: socios, pagos, check-in por RUT, clases con cupos y rutinas. API REST + frontend separado. | Django REST · JavaScript · SQLite/Neon |
+| **Sistema de Ferretería** 🔒 | Punto de venta e inventario para ferreterías, con instalador .exe para Windows (PHP, Apache y MariaDB incluidos) y respaldo diario. | PHP · MariaDB · Inno Setup |
 | [**JupiterX**](https://github.com/THEAce-17/mi-reproductor) | Reproductor de música para Android con reproducción en segundo plano, playlists y temporizador de sueño. APK compilado con GitHub Actions. | Flutter · Dart |
+
+🔒 = proyecto comercial con código privado; demo a pedido.
 
 ### 📫 Contacto
 
